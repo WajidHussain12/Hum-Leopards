@@ -28,4 +28,5 @@
     <string name="exo_download_paused_for_wifi">Les baixades estan esperant una Wi‑Fi</string>
     <string name="exo_download_removing">"S'estan suprimint les baixades"</string>
     <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="status_bar_notification_info_overflow">999+testing</string>
 </resources>
